@@ -9,5 +9,5 @@ This is the roadmap for **retax** only. You could see the roadmap of **retax-com
 
 # 1.0
 * [x] Add more tests for [retax-core](https://github.com/retaxJS/retax-core)
-* [ ] Increase **retax-core** coverage to 100%
+* [x] Increase **retax-core** coverage to 100%
 * [x] Add more examples (at least one more showing how to create an API and how to inject it into an actions creator)
